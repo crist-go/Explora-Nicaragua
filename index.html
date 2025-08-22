@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Explora Nicaragua</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"/>
+</head>
+<body>
+
+  <header class="header">
+    <h1 class="logo">EXPLORA <span>NICARAGUA</span></h1>
+    <nav class="nav">
+      <a href="#">Inicio</a>
+      <a href="#">Sobre Nosotros</a>
+      <a href="#">Destinos</a>
+      <a href="#">Experiencias</a>
+      <a href="#">Blog</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="imagenes/turistico.jpg" alt="Turístico" class="hero-image" />
+    <div class="hero-text">
+      <h2>DESCUBRE LO OCULTO.<br />VIVE LO AUTÉNTICO.</h2>
+      <button onclick="explorar()">Explora ahora</button>
+    </div>
+  </section>
+
+  <section id="intro" class="intro">
+  <div class="intro-texto">
+    <h1>¿Listo para sentir el corazón de Centroamérica?</h1>
+    <p>
+      Nicaragua no es solo un destino. Es un viaje al alma de la tierra, donde los volcanes cuentan historias, las playas susurran libertad y la cultura vibra con autenticidad.
+    </p>
+    <p>
+      Explora pueblos llenos de color, sabores que despiertan tus sentidos y paisajes que parecen sacados de una pintura. Aquí, cada rincón tiene algo que decir... y tú estás invitado a escucharlo.
+    </p>
+    <button onclick="mostrarSeccion('inicio')">Comienza tu aventura</button>
+  </div>
+    <div class="intro-images">
+      <img src="imagenes/cultura.jpg" alt="Cultura" />
+      <img src="imagenes/gastronomia.jpg" alt="Gastronomía" />
+      <img src="imagenes/tradicion .jpg" alt="Tradición" />
+    </div>
+  </section>
+
+  <section class="destinos">
+    <h3>DESTINOS DESTACADOS</h3>
+    <div class="destino-grid">
+      <img src="imagenes/san juan del sur.jpg" alt="San Juan del Sur" />
+      <img src="imagenes/leon.jpg" alt="León" />
+    </div>
+  </section>
+
+  <section class="experiencias">
+    <h3>EXPERIENCIAS</h3>
+    <hr />
+  </section>
+
+  <footer class="footer">
+    <div class="social">
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+    <div class="newsletter">
+      <h4>Boletín informativo</h4>
+      <input type="email" placeholder="Correo electrónico" id="correo" />
+      <button onclick="suscribirse()">Suscribirse</button>
+    </div>
+    <div class="legal">
+      <a href="#">Política de privacidad</a>
+      <a href="#">Aviso legal</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
